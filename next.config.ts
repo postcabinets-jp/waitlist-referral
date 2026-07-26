@@ -8,6 +8,11 @@ const securityHeaders = [
 ]
 
 const nextConfig: NextConfig = {
+  turbopack: {
+    resolveAlias: {
+      'shadcn/tailwind.css': './node_modules/shadcn/dist/tailwind.css',
+    },
+  },
   async headers() {
     return [
       {
