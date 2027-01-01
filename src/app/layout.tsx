@@ -13,8 +13,13 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: 'Waitlist Referral — バイラル紹介で登録者を加速',
-  description: 'GetWaitlist / LaunchList の完全無料OSS代替。ウェイトリスト登録 + バイラル紹介システムを5分でデプロイ。',
+  title: "Waitlist Referral | POSTCABINETS",
+  description: "Waitlist pages where every signup gets a referral link. 登録した人に紹介リンクを渡せる、事前登録ページのアプリです。",
+  openGraph: {
+    title: "Waitlist Referral",
+    description: "Waitlist pages where every signup gets a referral link. 登録した人に紹介リンクを渡せる、事前登録ページのアプリです。",
+    type: "website",
+  },
 };
 
 export default function RootLayout({

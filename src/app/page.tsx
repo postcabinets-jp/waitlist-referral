@@ -1,4 +1,3 @@
-import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import cover from "../../docs/cover.png";
@@ -80,11 +79,6 @@ const features = [
     ]
   }
 ];
-
-export const metadata: Metadata = {
-  title: "Waitlist Referral | POSTCABINETS",
-  description: "Waitlist pages where every signup gets a referral link. 登録した人に紹介リンクを渡せる、事前登録ページのアプリです。",
-};
 
 export default function Home() {
   return (
