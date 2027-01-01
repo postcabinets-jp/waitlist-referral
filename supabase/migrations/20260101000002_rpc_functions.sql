@@ -8,3 +8,7 @@ BEGIN
   WHERE id = subscriber_id;
 END;
 $$ LANGUAGE plpgsql SECURITY DEFINER;
+
+-- Only the server (service role) may change referral counts
+REVOKE EXECUTE ON FUNCTION public.increment_referral_count(UUID) FROM public, anon, authenticated;
+GRANT EXECUTE ON FUNCTION public.increment_referral_count(UUID) TO service_role;

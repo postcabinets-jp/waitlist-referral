@@ -152,8 +152,7 @@ CREATE POLICY "events_owner_select" ON public.waitlist_events
     waitlist_id IN (SELECT id FROM public.waitlists WHERE user_id = auth.uid())
   );
 
-CREATE POLICY "events_insert_service" ON public.waitlist_events
-  FOR INSERT WITH CHECK (true); -- insert via service role only
+-- Events are written by the server with the service role, which bypasses RLS
 
 -- -------------------------------------------------------
 -- Indexes

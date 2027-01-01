@@ -31,7 +31,7 @@ export async function createWaitlist(formData: FormData) {
 
   const { name, description, template } = parsed.data
 
-  const baseSlug = generateSlug(name)
+  const baseSlug = generateSlug(name) || `waitlist-${Date.now().toString(36)}`
   let slug = baseSlug
   let attempt = 0
 
